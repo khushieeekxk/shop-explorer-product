@@ -4,7 +4,7 @@ A responsive, single-page product browsing app built with React that lets users 
 
 ## Live Demo
 
-> _Deploy link goes here (Vercel / Netlify / GitHub Pages)_
+(https://shop-explorerweb.netlify.app/)
 
 ## Repository
 
