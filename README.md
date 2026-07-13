@@ -6,11 +6,6 @@ A responsive, single-page product browsing app built with React that lets users 
 
 (https://shop-explorerweb.netlify.app/)
 
-## Repository
-
-> _GitHub repo link goes here_
-
----
 
 ## Features
 
